@@ -1,10 +1,10 @@
-# Coppel Nexus 🚀
+# Coppel Nexus
 
 **Coppel Nexus** es una aplicación móvil multiplataforma (iOS y Android) diseñada especialmente para los colaboradores de **Coppel**. Su objetivo principal es actuar como un puente de apoyo para microemprendedores locales, permitiendo a los colaboradores referir negocios que requieran financiamiento y capacitación, realizar un diagnóstico inicial, dar seguimiento a su desarrollo educativo y obtener recompensas canjeables.
 
 ---
 
-## 📌 Tabla de Contenidos
+## Tabla de Contenidos
 1. [Propósito del Proyecto](#-propósito-del-proyecto)
 2. [Flujos y Funcionalidades Clave](#-flujos-y-funcionalidades-clave)
 3. [Arquitectura y Estructura de Navegación](#-arquitectura-y-estructura-de-navegación)
@@ -14,7 +14,7 @@
 
 ---
 
-## 🎯 Propósito del Proyecto
+## Propósito del Proyecto
 
 El proyecto busca incentivar y empoderar a los colaboradores de Coppel para que identifiquen y postulen a microempresarios de sus comunidades. A través de la aplicación:
 1. **El Colaborador:** Registra la información del microempresario, realiza una entrevista diagnóstica rápida y le da seguimiento a sus capacitaciones. A cambio, acumula **llaves (puntos)** que puede canjear por recompensas físicas o incentivos en un catálogo integrado.
@@ -22,7 +22,7 @@ El proyecto busca incentivar y empoderar a los colaboradores de Coppel para que 
 
 ---
 
-## 🛠️ Flujos y Funcionalidades Clave
+## Flujos y Funcionalidades Clave
 
 ### 1. Autenticación e Inicio de Sesión (`(auth)`)
 *   **Pantalla de Bienvenida (Splash):** Muestra el logo corporativo de Coppel con una animación de carga rápida.
@@ -61,7 +61,7 @@ Permite al colaborador supervisar el avance de las empresas asociadas dividiénd
 
 ---
 
-## 🏗️ Arquitectura y Estructura de Navegación
+## Arquitectura y Estructura de Navegación
 
 El proyecto está construido sobre **Expo Router**, utilizando un sistema de enrutamiento basado en archivos (File-based routing):
 
@@ -95,7 +95,7 @@ CoppelNexus/
 
 ---
 
-## webp 💻 Pila Tecnológica
+## webp Pila Tecnológica
 
 La aplicación utiliza tecnologías modernas del ecosistema móvil:
 *   **Framework Base:** [Expo (v52)](https://expo.dev/) y [React Native](https://reactnative.dev/) (con TypeScript) para la creación de la aplicación híbrida nativa.
@@ -108,7 +108,7 @@ La aplicación utiliza tecnologías modernas del ecosistema móvil:
 
 ---
 
-## 🎨 Sistema de Diseños y Colores
+## Sistema de Diseños y Colores
 
 La identidad visual está fuertemente alineada con los colores oficiales de **Coppel**, transmitiendo profesionalismo, confianza y dinamismo:
 
@@ -123,7 +123,7 @@ La identidad visual está fuertemente alineada con los colores oficiales de **Co
 
 ---
 
-## 🔄 Flujo de Trabajo (Diagrama)
+## Flujo de Trabajo (Diagrama)
 
 El siguiente flujo resume la experiencia del colaborador y del microempresario en Coppel Nexus:
 
