@@ -1,21 +1,10 @@
-// Archivo con el cual se ejecuta el proyecto
 import { Stack } from "expo-router";
-import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
-import "global.css";
 
-export default function RootLayout() {
-
+export default function AuthLayout() {
   return (
-
-    <SafeAreaProvider>
-      <SafeAreaView style={{ flex: 1 }}>
-        <Stack screenOptions={{ 
-          headerShown: false,
-          animation: 'fade_from_bottom'
-           }} />
-      </SafeAreaView>
-    </SafeAreaProvider>
-
+    <Stack>
+      <Stack.Screen name="splash" options={{ headerShown: false }} />
+      <Stack.Screen name="login" options={{ headerShown: false }} />
+    </Stack>
   );
-
 }
